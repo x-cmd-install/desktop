@@ -14,15 +14,15 @@ x install desktop
 
 ## 代码洞察
 
-合计: **352,538** 行代码（覆盖前 5 种语言、共 **1805** 个文件）。
+合计: **355,000** 行代码（覆盖前 5 种语言、共 **1814** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| JavaScript | 161,027 | 17,765 | 21,830 | 905 |
+| JavaScript | 162,430 | 17,894 | 21,969 | 911 |
 | TypeScript | 72,016 | 1,561 | 6,491 | 19 |
-| FreeMarker | 58,364 | 0 | 2,234 | 819 |
+| FreeMarker | 58,387 | 0 | 2,244 | 819 |
 | CppHeader | 17,980 | 4,492 | 3,054 | 1 |
-| Css | 14,028 | 703 | 2,815 | 61 |
+| Css | 14,796 | 730 | 2,970 | 64 |
 
 ## 源代码
 
@@ -32,48 +32,48 @@ x install desktop
 
 ## 发布
 
-- **最新版本**: `1.25b` (2026-11-29)
+- **最新版本**: `1.25.1b` (2026-12-05)
 - **最近提交**: 2026-12-05
 - **Release 含资产**: 15 个
 
 ## 流行度
 
-- **Star**: 46,169 · **Fork**: 2,055 · **开放 issue**: 10,695 · **贡献者**: 285
+- **Star**: 46,185 · **Fork**: 2,057 · **开放 issue**: 10,705 · **贡献者**: 286
 
 ## 累计统计
 
-- **发布数**: 201 · **已合并 PR**: 1571 · **开放 PR**: 87 · **已关闭 issue**: 9890 · **开放 issue**: 805 · **提交数**: 7297
+- **发布数**: 202 · **已合并 PR**: 1572 · **开放 PR**: 94 · **已关闭 issue**: 9894 · **开放 issue**: 811 · **提交数**: 7298
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 97 | 21 | 221 | 90 | 101 |
-| last60d | 2026-10-06 | 9 | 195 | 42 | 429 | 212 | 202 |
-| 90d | 2026-09-06 | 13 | 298 | 50 | 610 | 291 | 310 |
-| last180d | 2026-06-08 | 31 | 493 | 65 | 1021 | 481 | 500 |
-| 360d | 2025-12-10 | 63 | 890 | 77 | 2140 | 717 | 1177 |
-| last720d | 2024-12-15 | 100 | 1346 | 86 | 7242 | 805 | 4644 |
+| 30d | 2026-11-06 | 5 | 88 | 27 | 213 | 93 | 0 |
+| last60d | 2026-10-07 | 10 | 194 | 49 | 425 | 211 | 0 |
+| 90d | 2026-09-07 | 14 | 297 | 57 | 609 | 294 | 0 |
+| last180d | 2026-06-09 | 32 | 490 | 72 | 1021 | 482 | 0 |
+| 360d | 2025-12-11 | 64 | 890 | 84 | 2140 | 723 | 0 |
+| last720d | 2024-12-16 | 100 | 1346 | 93 | 7213 | 811 | 4644 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [linux-aarch64.mar](https://github.com/zen-browser/desktop/releases/download/1.25b/linux-aarch64.mar) | 99.9 MiB | `native/linux/arm64` |
-| [linux.mar](https://github.com/zen-browser/desktop/releases/download/1.25b/linux.mar) | 112.5 MiB | `other` |
-| [macos.mar](https://github.com/zen-browser/desktop/releases/download/1.25b/macos.mar) | 164.6 MiB | `native/darwin/x64` |
-| [windows-arm64.mar](https://github.com/zen-browser/desktop/releases/download/1.25b/windows-arm64.mar) | 110.3 MiB | `native/win/arm64` |
-| [windows.mar](https://github.com/zen-browser/desktop/releases/download/1.25b/windows.mar) | 123.8 MiB | `native/win/x64` |
-| [zen-aarch64.AppImage](https://github.com/zen-browser/desktop/releases/download/1.25b/zen-aarch64.AppImage) | 132.1 MiB | `other` |
-| [zen-aarch64.AppImage.zsync](https://github.com/zen-browser/desktop/releases/download/1.25b/zen-aarch64.AppImage.zsync) | 231.5 KiB | `other` |
-| [zen-x86_64.AppImage](https://github.com/zen-browser/desktop/releases/download/1.25b/zen-x86_64.AppImage) | 143.1 MiB | `other` |
-| [zen-x86_64.AppImage.zsync](https://github.com/zen-browser/desktop/releases/download/1.25b/zen-x86_64.AppImage.zsync) | 250.7 KiB | `other` |
-| [zen.installer-arm64.exe](https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer-arm64.exe) | 109.4 MiB | `other` |
-| [zen.installer.exe](https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe) | 114.4 MiB | `other` |
-| [zen.linux-aarch64.tar.xz](https://github.com/zen-browser/desktop/releases/download/1.25b/zen.linux-aarch64.tar.xz) | 99.6 MiB | `native/linux/arm64` |
-| [zen.linux-x86_64.tar.xz](https://github.com/zen-browser/desktop/releases/download/1.25b/zen.linux-x86_64.tar.xz) | 109.3 MiB | `native/linux/x64` |
-| [zen.macos-universal.dmg](https://github.com/zen-browser/desktop/releases/download/1.25b/zen.macos-universal.dmg) | 230.4 MiB | `native/darwin/x64` |
-| [zen.source.tar.zst](https://github.com/zen-browser/desktop/releases/download/1.25b/zen.source.tar.zst) | 1.0 GiB | `other` |
+| [linux-aarch64.mar](https://github.com/zen-browser/desktop/releases/download/1.25.1b/linux-aarch64.mar) | 99.8 MiB | `native/linux/arm64` |
+| [linux.mar](https://github.com/zen-browser/desktop/releases/download/1.25.1b/linux.mar) | 112.4 MiB | `other` |
+| [macos.mar](https://github.com/zen-browser/desktop/releases/download/1.25.1b/macos.mar) | 164.7 MiB | `native/darwin/x64` |
+| [windows-arm64.mar](https://github.com/zen-browser/desktop/releases/download/1.25.1b/windows-arm64.mar) | 110.2 MiB | `native/win/arm64` |
+| [windows.mar](https://github.com/zen-browser/desktop/releases/download/1.25.1b/windows.mar) | 123.7 MiB | `native/win/x64` |
+| [zen-aarch64.AppImage](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-aarch64.AppImage) | 132.1 MiB | `other` |
+| [zen-aarch64.AppImage.zsync](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-aarch64.AppImage.zsync) | 231.5 KiB | `other` |
+| [zen-x86_64.AppImage](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-x86_64.AppImage) | 143.0 MiB | `other` |
+| [zen-x86_64.AppImage.zsync](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-x86_64.AppImage.zsync) | 250.5 KiB | `other` |
+| [zen.installer-arm64.exe](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer-arm64.exe) | 109.4 MiB | `other` |
+| [zen.installer.exe](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer.exe) | 114.3 MiB | `other` |
+| [zen.linux-aarch64.tar.xz](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.linux-aarch64.tar.xz) | 99.6 MiB | `native/linux/arm64` |
+| [zen.linux-x86_64.tar.xz](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.linux-x86_64.tar.xz) | 109.3 MiB | `native/linux/x64` |
+| [zen.macos-universal.dmg](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg) | 230.7 MiB | `native/darwin/x64` |
+| [zen.source.tar.zst](https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.source.tar.zst) | 1.0 GiB | `other` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ desktop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:50:45Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:44:43Z._
