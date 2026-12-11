@@ -14,15 +14,15 @@ x install desktop
 
 ## Code insight
 
-Total: **364,782** lines of code across **1836** files in the top 5 languages.
+Total: **366,591** lines of code across **1845** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 167,319 | 18,489 | 22,350 | 931 |
+| JavaScript | 168,814 | 18,672 | 22,475 | 940 |
 | TypeScript | 72,017 | 1,561 | 6,491 | 19 |
-| FreeMarker | 62,423 | 0 | 2,270 | 820 |
+| FreeMarker | 62,484 | 0 | 2,274 | 820 |
 | CppHeader | 17,980 | 4,492 | 3,054 | 1 |
-| Css | 15,347 | 748 | 3,070 | 65 |
+| Css | 15,523 | 754 | 3,103 | 65 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **364,782** lines of code across **1836** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.26b` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 46,249 · **Forks**: 2,079 · **Open issues**: 10,755 · **Contributors**: 289
+- **Stars**: 46,288 · **Forks**: 2,089 · **Open issues**: 10,785 · **Contributors**: 291
 
 ## Totals (cumulative)
 
-- **Releases**: 203 · **Merged PRs**: 1586 · **Open PRs**: 99 · **Closed issues**: 9935 · **Open issues**: 820 · **Commits**: 7316
+- **Releases**: 203 · **Merged PRs**: 1592 · **Open PRs**: 107 · **Closed issues**: 9947 · **Open issues**: 838 · **Commits**: 7318
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 94 | 30 | 230 | 86 | 88 |
-| last60d | 2026-10-11 | 9 | 193 | 53 | 435 | 205 | 197 |
-| 90d | 2026-09-11 | 15 | 290 | 60 | 621 | 297 | 302 |
-| last180d | 2026-06-13 | 32 | 493 | 76 | 1037 | 477 | 498 |
-| 360d | 2025-12-15 | 63 | 902 | 89 | 2163 | 730 | 1181 |
-| last720d | 2024-12-20 | 100 | 1359 | 98 | 7201 | 820 | 4614 |
+| 30d | 2026-11-11 | 5 | 90 | 36 | 231 | 97 | 0 |
+| last60d | 2026-10-12 | 9 | 197 | 62 | 438 | 220 | 0 |
+| 90d | 2026-09-12 | 15 | 292 | 69 | 622 | 312 | 0 |
+| last180d | 2026-06-14 | 31 | 498 | 85 | 1037 | 491 | 0 |
+| 360d | 2025-12-16 | 63 | 906 | 98 | 2162 | 749 | 0 |
+| last720d | 2024-12-21 | 100 | 1364 | 107 | 7198 | 839 | 4606 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for desktop lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:13:34Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:24:48Z._
