@@ -14,15 +14,15 @@ x install desktop
 
 ## Code insight
 
-Total: **372,873** lines of code across **1866** files in the top 5 languages.
+Total: **372,991** lines of code across **1868** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 171,757 | 18,852 | 22,784 | 954 |
+| JavaScript | 171,862 | 18,877 | 22,806 | 956 |
 | TypeScript | 72,017 | 1,561 | 6,491 | 19 |
-| FreeMarker | 65,126 | 0 | 2,351 | 827 |
+| FreeMarker | 65,127 | 0 | 2,351 | 827 |
 | CppHeader | 17,980 | 4,492 | 3,054 | 1 |
-| Css | 15,873 | 769 | 3,159 | 65 |
+| Css | 15,876 | 769 | 3,159 | 65 |
 
 ## Source
 
@@ -32,48 +32,48 @@ Total: **372,873** lines of code across **1866** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.26b` (2026-12-10)
-- **Last commit**: 2026-12-17
+- **Latest**: `1.27b` (2026-12-18)
+- **Last commit**: 2026-12-19
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 46,412 · **Forks**: 2,115 · **Open issues**: 10,857 · **Contributors**: 302
+- **Stars**: 46,426 · **Forks**: 2,119 · **Open issues**: 10,870 · **Contributors**: 303
 
 ## Totals (cumulative)
 
-- **Releases**: 203 · **Merged PRs**: 1631 · **Open PRs**: 114 · **Closed issues**: 10004 · **Open issues**: 853 · **Commits**: 7357
+- **Releases**: 204 · **Merged PRs**: 1638 · **Open PRs**: 121 · **Closed issues**: 10017 · **Open issues**: 853 · **Commits**: 7364
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 104 | 44 | 232 | 107 | 112 |
-| last60d | 2026-10-19 | 8 | 214 | 63 | 445 | 223 | 213 |
-| 90d | 2026-09-19 | 13 | 313 | 77 | 632 | 319 | 323 |
-| last180d | 2026-06-21 | 29 | 517 | 93 | 1044 | 484 | 526 |
-| 360d | 2025-12-23 | 62 | 939 | 105 | 2176 | 762 | 1210 |
-| last720d | 2024-12-28 | 100 | 1401 | 113 | 7165 | 853 | 4553 |
+| 30d | 2026-11-19 | 4 | 109 | 51 | 237 | 104 | 119 |
+| last60d | 2026-10-20 | 9 | 217 | 69 | 449 | 222 | 220 |
+| 90d | 2026-09-20 | 14 | 318 | 84 | 639 | 319 | 330 |
+| last180d | 2026-06-22 | 30 | 522 | 100 | 1053 | 480 | 533 |
+| 360d | 2025-12-24 | 63 | 945 | 112 | 2183 | 762 | 1217 |
+| last720d | 2024-12-29 | 100 | 1408 | 120 | 7172 | 853 | 4536 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [linux-aarch64.mar](https://github.com/zen-browser/desktop/releases/download/1.26b/linux-aarch64.mar) | 100.5 MiB | `native/linux/arm64` |
-| [linux.mar](https://github.com/zen-browser/desktop/releases/download/1.26b/linux.mar) | 114.1 MiB | `other` |
-| [macos.mar](https://github.com/zen-browser/desktop/releases/download/1.26b/macos.mar) | 166.2 MiB | `native/darwin/x64` |
-| [windows-arm64.mar](https://github.com/zen-browser/desktop/releases/download/1.26b/windows-arm64.mar) | 110.9 MiB | `native/win/arm64` |
-| [windows.mar](https://github.com/zen-browser/desktop/releases/download/1.26b/windows.mar) | 125.2 MiB | `native/win/x64` |
-| [zen-aarch64.AppImage](https://github.com/zen-browser/desktop/releases/download/1.26b/zen-aarch64.AppImage) | 132.7 MiB | `other` |
-| [zen-aarch64.AppImage.zsync](https://github.com/zen-browser/desktop/releases/download/1.26b/zen-aarch64.AppImage.zsync) | 232.4 KiB | `other` |
-| [zen-x86_64.AppImage](https://github.com/zen-browser/desktop/releases/download/1.26b/zen-x86_64.AppImage) | 144.7 MiB | `other` |
-| [zen-x86_64.AppImage.zsync](https://github.com/zen-browser/desktop/releases/download/1.26b/zen-x86_64.AppImage.zsync) | 253.4 KiB | `other` |
-| [zen.installer-arm64.exe](https://github.com/zen-browser/desktop/releases/download/1.26b/zen.installer-arm64.exe) | 110.1 MiB | `other` |
-| [zen.installer.exe](https://github.com/zen-browser/desktop/releases/download/1.26b/zen.installer.exe) | 115.6 MiB | `other` |
-| [zen.linux-aarch64.tar.xz](https://github.com/zen-browser/desktop/releases/download/1.26b/zen.linux-aarch64.tar.xz) | 100.3 MiB | `native/linux/arm64` |
-| [zen.linux-x86_64.tar.xz](https://github.com/zen-browser/desktop/releases/download/1.26b/zen.linux-x86_64.tar.xz) | 110.9 MiB | `native/linux/x64` |
-| [zen.macos-universal.dmg](https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg) | 232.0 MiB | `native/darwin/x64` |
-| [zen.source.tar.zst](https://github.com/zen-browser/desktop/releases/download/1.26b/zen.source.tar.zst) | 1.0 GiB | `other` |
+| [linux-aarch64.mar](https://github.com/zen-browser/desktop/releases/download/1.27b/linux-aarch64.mar) | 100.6 MiB | `native/linux/arm64` |
+| [linux.mar](https://github.com/zen-browser/desktop/releases/download/1.27b/linux.mar) | 114.0 MiB | `other` |
+| [macos.mar](https://github.com/zen-browser/desktop/releases/download/1.27b/macos.mar) | 166.1 MiB | `native/darwin/x64` |
+| [windows-arm64.mar](https://github.com/zen-browser/desktop/releases/download/1.27b/windows-arm64.mar) | 104.1 MiB | `native/win/arm64` |
+| [windows.mar](https://github.com/zen-browser/desktop/releases/download/1.27b/windows.mar) | 118.0 MiB | `native/win/x64` |
+| [zen-aarch64.AppImage](https://github.com/zen-browser/desktop/releases/download/1.27b/zen-aarch64.AppImage) | 132.8 MiB | `other` |
+| [zen-aarch64.AppImage.zsync](https://github.com/zen-browser/desktop/releases/download/1.27b/zen-aarch64.AppImage.zsync) | 232.6 KiB | `other` |
+| [zen-x86_64.AppImage](https://github.com/zen-browser/desktop/releases/download/1.27b/zen-x86_64.AppImage) | 144.6 MiB | `other` |
+| [zen-x86_64.AppImage.zsync](https://github.com/zen-browser/desktop/releases/download/1.27b/zen-x86_64.AppImage.zsync) | 253.3 KiB | `other` |
+| [zen.installer-arm64.exe](https://github.com/zen-browser/desktop/releases/download/1.27b/zen.installer-arm64.exe) | 103.4 MiB | `other` |
+| [zen.installer.exe](https://github.com/zen-browser/desktop/releases/download/1.27b/zen.installer.exe) | 108.5 MiB | `other` |
+| [zen.linux-aarch64.tar.xz](https://github.com/zen-browser/desktop/releases/download/1.27b/zen.linux-aarch64.tar.xz) | 100.1 MiB | `native/linux/arm64` |
+| [zen.linux-x86_64.tar.xz](https://github.com/zen-browser/desktop/releases/download/1.27b/zen.linux-x86_64.tar.xz) | 110.7 MiB | `native/linux/x64` |
+| [zen.macos-universal.dmg](https://github.com/zen-browser/desktop/releases/download/1.27b/zen.macos-universal.dmg) | 231.9 MiB | `native/darwin/x64` |
+| [zen.source.tar.zst](https://github.com/zen-browser/desktop/releases/download/1.27b/zen.source.tar.zst) | 1.0 GiB | `other` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for desktop lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:30:10Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:05:32Z._
