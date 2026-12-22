@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 105468956,
       "digest": "sha256:41251930c62092b6a13c34cee7337d51e19ed111dea6b447fe6deb871725aaf1",
-      "download_count": 125,
+      "download_count": 174,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:33Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/linux-aarch64.mar"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 119540956,
       "digest": "sha256:54731e518aee5e0e79eab7e7d45da1c516e5347ce4b9f15e8f0e1bfd367c8ee6",
-      "download_count": 11225,
+      "download_count": 14171,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:33Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/linux.mar"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 174913560,
       "digest": "sha256:a24007854f69aca2f0c30b28c8b0cb904696c495954f3869931a9399fb0bdf9d",
-      "download_count": 50143,
+      "download_count": 68242,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:36Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/macos.mar"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 116377316,
       "digest": "sha256:70d8b1870d5dcd42adef37f91564907f60c6b423dfd7264791da7937cf5e5d2c",
-      "download_count": 1563,
+      "download_count": 2050,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:35Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/windows-arm64.mar"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 130961044,
       "digest": "sha256:50da099b0c4ff00b2e3a718543573769168d79f929f9376bf9493f734e529753",
-      "download_count": 130609,
+      "download_count": 175098,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:35Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/windows.mar"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 139252672,
       "digest": "sha256:08c5b8a2744cb11c6c3579849a2375d7f185adb7677c05c7f1b47a3513bf686e",
-      "download_count": 46,
+      "download_count": 73,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:35Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-aarch64.AppImage"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 238198,
       "digest": "sha256:6d8f2c9bf96a1ad73c4176e92b60f3a358bc8594a439560eae6989b06a6c18ae",
-      "download_count": 23,
+      "download_count": 34,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:29Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-aarch64.AppImage.zsync"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 151656576,
       "digest": "sha256:88fdf879f7c1e2c144a54e96bdeabd05fa1885700122bfe89abd84337fe283b9",
-      "download_count": 542,
+      "download_count": 777,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:35Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-x86_64.AppImage"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 259392,
       "digest": "sha256:2685df5d7ec454f359bb80de408c600a8c6b15162620e2cea44aa45306ae9abd",
-      "download_count": 720,
+      "download_count": 1135,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:29Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-x86_64.AppImage.zsync"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 115526872,
       "digest": "sha256:3c6656306a8405decdfbd407b94d86fa534f6ae1922702cccfd3405d17f6a6c8",
-      "download_count": 888,
+      "download_count": 1355,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:33Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer-arm64.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 120950368,
       "digest": "sha256:fd6c2a5143868c7600bd6903f1d08c79932c03cb0fad624472586c1d7f0db37e",
-      "download_count": 17811,
+      "download_count": 27019,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:34Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 105170336,
       "digest": "sha256:59dff27c93866288beced9a6eaa8d54acc6ec7729db13f4dfbdd1777f98686b7",
-      "download_count": 270,
+      "download_count": 394,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:35Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.linux-aarch64.tar.xz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 116305560,
       "digest": "sha256:5191e6107b8bd476addcc1e0997a35f4eb9092a106761578c32f75b9f58a25a9",
-      "download_count": 9443,
+      "download_count": 14345,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:33Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.linux-x86_64.tar.xz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 244656034,
       "digest": "sha256:b8fe12337a940662ce647684bb012dc11fcac5b2643163ded81d393ae9e47cdd",
-      "download_count": 13354,
+      "download_count": 22066,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:27:39Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.macos-universal.dmg"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1089543695,
       "digest": "sha256:6599d2b95b5adbad5dba389ed014daa342043acee363802b7aa9903ac2e416e1",
-      "download_count": 86,
+      "download_count": 162,
       "created_at": "2026-12-19T12:27:29Z",
       "updated_at": "2026-12-19T12:28:06Z",
       "browser_download_url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.source.tar.zst"
@@ -582,13 +582,13 @@
   "body": "# Zen Stable Release\n\n\n## New Features\n- Restoring a backup now keeps your mods, Boosts, Live Folders and other Zen settings.\n\n## Fixes\n- Fixed several theme issues introduced in 1.27b. ([#17409](https://github.com/zen-browser/desktop/issues/17409))\n- Fixed Little Zen not closing when opening a shared item. ([#17421](https://github.com/zen-browser/desktop/issues/17421))\n- Zen no longer preloads a new tab page in the background when it isn't needed, saving memory. ([#17394](https://github.com/zen-browser/desktop/issues/17394))\n- More bug fixes and improvements.\n",
   "reactions": {
     "url": "https://api.github.com/repos/zen-browser/desktop/releases/489068004/reactions",
-    "total_count": 28,
-    "+1": 9,
+    "total_count": 30,
+    "+1": 10,
     "-1": 0,
     "laugh": 0,
     "hooray": 2,
     "confused": 0,
-    "heart": 12,
+    "heart": 13,
     "rocket": 5,
     "eyes": 0
   }
