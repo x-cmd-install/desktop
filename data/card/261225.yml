@@ -1,0 +1,228 @@
+about:
+  description: "Welcome to a calmer internet"
+  license: MPL-2.0
+  homepage: https://zen-browser.app
+  head: 77ebce8
+  archived: false
+  latestVersion: "1.28b"
+  latestRelease: "1.28b"
+  latestPrerelease: "twilight-1"
+  collectedAt: 2026-12-25T07:28:58Z
+timeline:
+  created: 2024-03-28
+  lastCommit: 2026-12-24
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-23
+  lastPrerelease: 2026-02-21
+popularity:
+  star: 46588
+  watcher: 103
+  fork: 2148
+  release: 206
+  contributor: 310
+  pullRequest: 2596
+  issue: 10960
+language:
+  C++: 9326338
+  Fluent: 3155883
+  JavaScript: 2456802
+  CSS: 497886
+  HTML: 140714
+  Python: 47413
+  Shell: 28591
+  Swift: 27969
+  Objective-C++: 21630
+  Rust: 15945
+  PowerShell: 11944
+  Makefile: 6421
+  Objective-C: 3286
+  CMake: 2007
+totalBytes: 15742829
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 6
+    mergedPR: 119
+    openPR: 58
+    closedIssue: 248
+    openIssue: 125
+    commit: 122
+  last60d:
+    since: 2026-10-26
+    release: 10
+    mergedPR: 225
+    openPR: 77
+    closedIssue: 461
+    openIssue: 228
+    commit: 226
+  last90d:
+    since: 2026-09-26
+    release: 15
+    mergedPR: 331
+    openPR: 92
+    closedIssue: 669
+    openIssue: 338
+    commit: 339
+  last180d:
+    since: 2026-06-28
+    release: 31
+    mergedPR: 542
+    openPR: 107
+    closedIssue: 1095
+    openIssue: 502
+    commit: 549
+  last360d:
+    since: 2025-12-30
+    release: 65
+    mergedPR: 970
+    openPR: 120
+    closedIssue: 2211
+    openIssue: 791
+    commit: 1224
+  last720d:
+    since: 2025-01-04
+    release: 100
+    mergedPR: 1429
+    openPR: 128
+    closedIssue: 7163
+    openIssue: 882
+    commit: 4440
+total:
+  release: 206
+  mergedPR: 1665
+  openPR: 129
+  closedIssue: 10078
+  openIssue: 882
+  commit: 7391
+---
+path: /home/runner/.x-repo/github.com/zen-browser/desktop
+collectedAt: 2026-12-25T07:30:22Z
+loc:
+  JavaScript:
+    code: 173279
+    comments: 18959
+    blanks: 22910
+    files: 962
+  TypeScript:
+    code: 72017
+    comments: 1561
+    blanks: 6491
+    files: 19
+  FreeMarker:
+    code: 65141
+    comments: 0
+    blanks: 2351
+    files: 827
+  CppHeader:
+    code: 17980
+    comments: 4492
+    blanks: 3054
+    files: 1
+  Css:
+    code: 16061
+    comments: 768
+    blanks: 3189
+    files: 65
+  Json:
+    code: 9228
+    comments: 0
+    blanks: 13
+    files: 55
+  Python:
+    code: 6421
+    comments: 515
+    blanks: 1226
+    files: 54
+  Cpp:
+    code: 3644
+    comments: 472
+    blanks: 623
+    files: 35
+  Svg:
+    code: 2782
+    comments: 101
+    blanks: 0
+    files: 452
+  Toml:
+    code: 2157
+    comments: 159
+    blanks: 857
+    files: 65
+  Html:
+    code: 1485
+    comments: 38
+    blanks: 67
+    files: 109
+  Yaml:
+    code: 869
+    comments: 185
+    blanks: 372
+    files: 42
+  Swift:
+    code: 714
+    comments: 24
+    blanks: 61
+    files: 1
+  Sh:
+    code: 662
+    comments: 118
+    blanks: 133
+    files: 11
+  CHeader:
+    code: 572
+    comments: 422
+    blanks: 230
+    files: 21
+  ObjectiveCpp:
+    code: 532
+    comments: 49
+    blanks: 98
+    files: 10
+  Bitbake:
+    code: 466
+    comments: 56
+    blanks: 21
+    files: 12
+  Rust:
+    code: 253
+    comments: 122
+    blanks: 24
+    files: 1
+  PowerShell:
+    code: 218
+    comments: 32
+    blanks: 59
+    files: 3
+  Makefile:
+    code: 105
+    comments: 54
+    blanks: 49
+    files: 1
+  CMake:
+    code: 46
+    comments: 8
+    blanks: 14
+    files: 2
+  Markdown:
+    code: 0
+    comments: 11046
+    blanks: 1184
+    files: 44
+  Text:
+    code: 0
+    comments: 17
+    blanks: 6
+    files: 4
+total:
+  code: 375040
+  comments: 39219
+  blanks: 43078
+  files: 2796
+---
+
+---
+  - zen-bin
+  - pingsender
+  - zen
+  - gfxtest
+  - updater
